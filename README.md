@@ -99,23 +99,19 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL
 
-According to KVL, **Vs = VR1 + VR2 + VR3**.
+<img width="1600" height="1208" alt="WhatsApp Image 2026-12-05 at 5 55 11 PM" src="https://github.com/user-attachments/assets/01f1c6a2-38a4-477a-80d5-0b8ea95ec3d7" />
 
-Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
+<img width="1600" height="599" alt="WhatsApp Image 2026-12-05 at 5 55 12 PM" src="https://github.com/user-attachments/assets/60ed94bf-c436-4a06-b8ba-d10295e75713" />
 
-*[ Paste the KVL calculation screenshot here ]*
 
-**Figure 5:** KVL calculation
 
 ### B. KCL
 
-According to KCL, **It = I1 + I2 + I3**.
+<img width="1600" height="1409" alt="WhatsApp Image 2026-12-05 at 5 55 12 PM (1)" src="https://github.com/user-attachments/assets/5fbb82b6-0b9a-435c-beec-dc3435d301c1" />
 
-Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
+<img width="1600" height="1105" alt="WhatsApp Image 2026-12-05 at 5 55 13 PM" src="https://github.com/user-attachments/assets/3fa53440-b0f6-4b2d-8d0d-e816eb8fd997" />
 
-*[ Paste the KCL calculation screenshot here ]*
 
-**Figure 6:** KCL calculation
 
 ## RESULT
 
