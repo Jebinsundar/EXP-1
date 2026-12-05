@@ -54,15 +54,15 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-*[ Insert the KVL circuit diagram here ]*
+<img width="1600" height="1207" alt="WhatsApp Image 2026-12-05 at 5 42 18 PM" src="https://github.com/user-attachments/assets/bb4142d8-63af-44cb-8817-001537565919" />
 
-**Figure 1:** KVL verification circuit
+
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
+<img width="1600" height="1207" alt="WhatsApp Image 2026-12-05 at 5 42 18 PM" src="https://github.com/user-attachments/assets/7e2a373d-baa1-4e57-a899-ac3f7f455b56" />
 
-**Figure 2:** KCL verification circuit
+
 
 ## SIMULATION USING PROTEUS
 
@@ -85,17 +85,13 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL – Voltage measurements
 
-| S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+<img width="1600" height="1207" alt="WhatsApp Image 2026-12-05 at 5 42 18 PM" src="https://github.com/user-attachments/assets/657f9214-79b6-4c44-8652-287458f4b544" />
+
 
 ### B. KCL – Current measurements
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
-| Practical | | | | | | |
+<img width="1600" height="1207" alt="WhatsApp Image 2026-12-05 at 5 42 18 PM" src="https://github.com/user-attachments/assets/a5a8b3ab-e1a3-411a-bbcc-6e649e047d08" />
+
 
 ## CALCULATIONS
 
