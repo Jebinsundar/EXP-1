@@ -60,7 +60,8 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### B. KCL circuit diagram
 
-<img width="1600" height="1207" alt="WhatsApp Image 2026-12-05 at 5 42 18 PM" src="https://github.com/user-attachments/assets/7e2a373d-baa1-4e57-a899-ac3f7f455b56" />
+<img width="1600" height="1449" alt="WhatsApp Image 2026-12-05 at 5 42 19 PM" src="https://github.com/user-attachments/assets/c70a548f-b7b4-4a9c-90ab-86a800e0ca2b" />
+
 
 
 
@@ -85,12 +86,13 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL – Voltage measurements
 
-<img width="1600" height="1207" alt="WhatsApp Image 2026-12-05 at 5 42 18 PM" src="https://github.com/user-attachments/assets/657f9214-79b6-4c44-8652-287458f4b544" />
+<img width="1600" height="707" alt="WhatsApp Image 2026-12-05 at 5 42 21 PM" src="https://github.com/user-attachments/assets/ddf622a1-f038-423c-b38c-45f279bf90ed" />
+
 
 
 ### B. KCL – Current measurements
 
-<img width="1600" height="1207" alt="WhatsApp Image 2026-12-05 at 5 42 18 PM" src="https://github.com/user-attachments/assets/a5a8b3ab-e1a3-411a-bbcc-6e649e047d08" />
+<img width="1600" height="535" alt="WhatsApp Image 2026-12-05 at 5 42 20 PM" src="https://github.com/user-attachments/assets/9f79444b-6e56-4f90-9778-e990d4b321be" />
 
 
 ## CALCULATIONS
